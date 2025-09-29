@@ -1,0 +1,83 @@
+body {
+    background-color: #8bc4ccd8;
+    color: #445b1d;
+    font-family: "Golos Text", sans-serif;  
+}
+
+main{
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h1 {
+    font-size: 65px;
+    font-weight: 700;
+    line-height: 100%;
+    
+}
+
+h2 {
+    background-color: #c1d2d1;
+    padding: 15px;
+    font-weight: 600;
+    border-radius: 16px;
+    margin-bottom: 32px;
+}
+
+p {
+    font-size: 15px;
+    
+
+}
+
+h3{
+    background-color: #739973;
+    color: #c9e0df;
+    font-weight: 50px;
+}
+
+h4{
+    background-color: #c1d2d1;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-bottom: 30px
+}
+ul{
+    font-size: 15px;
+    
+}
+ul{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+ul{
+    background-color: #b2d0d4;
+    border-radius: 20px
+}
+
+.intro{
+    color: #000000;
+    font-size: 18px;
+}
+
+.different{
+    color: #246d71;
+    font-family: "Bodoni Moda", serif;
+    font-weight: 800;
+    background-color: 
+}
+
+a {
+    color: #2e552e;
+    font-family: "Bodoni Moda", serif;
+    border: 3px solid; 
+    border-style: dotted;
+    border-radius: 14px;
+    padding-left: 10px;
+    padding-right: 10px;
+    transition: all 1s;
+}
+
+a:hover {
+    background-color: #739973;
+    color: #000000;
+}
